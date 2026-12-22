@@ -1,0 +1,84 @@
+# Linguistic Feature Importance and Interactions in AI-Generated Text Classification
+
+## Research objective
+
+This project investigates how linguistic feature construction affects
+classification performance, feature importance and feature interactions
+in AI-generated text detection.
+
+Particular attention is given to text length as a potential confounding
+variable and to the methodological limitations of interpreting
+linguistic features through explainable AI techniques.
+
+## Dataset
+
+[julia-lukasiewicz-pater/small-GPT-wiki-intro-features](https://huggingface.co/datasets/julia-lukasiewicz-pater/small-GPT-wiki-intro-features)
+
+- 100,000 human-written and AI-generated texts
+- 48 original numerical predictors
+- 44 revised predictors
+- Lexical diversity, entropy, readability, morphosyntactic,
+  dependency-based and coherence measures
+
+## Methodology
+
+### Data analysis and feature revision
+
+- Exploratory data analysis
+- Missing value and outlier analysis
+- Feature correlation and redundancy analysis
+- Investigation of text length dependence
+- Revision of entropy and readability features
+
+### Classification
+
+- Length-only baseline
+- Logistic Regression
+- Random Forest
+- XGBoost
+- Hyperparameter optimization through randomized search
+- Stratified cross-validation
+- Paired bootstrap confidence intervals
+- McNemar's test
+
+### Explainable AI
+
+- Model-specific feature importance
+- Importance concentration analysis
+- Permutation Feature Importance
+- Global and local SHAP explanations
+- SHAP dependence analysis
+- LIME fidelity and sensitivity analysis
+- Cross-method explanation agreement
+- Global and local pairwise feature interactions
+- Second-order k-SII decomposition using native XGBoost
+  TreeSHAP interaction values
+
+## Main findings
+
+- Text length provides substantial predictive information,
+  both directly and through length-sensitive linguistic measures.
+- Feature revision improves tree-based classifiers but reduces
+  Logistic Regression performance.
+- The revised XGBoost model achieves a ROC-AUC of approximately 0.989.
+- LIME approximation accuracy, neighbourhood fidelity and agreement
+  with SHAP do not consistently improve together.
+- Text length remains a central interacting variable after
+  feature revision.
+- Pairwise interactions can compensate for individual feature
+  effects, preventing classification errors that cannot be
+  explained through standard feature attributions alone.
+
+## Notebook
+
+[Full analysis notebook](ai_generated_text_classification_xai.ipynb)
+
+## Academic context
+
+Explainable AI coursework — Second-level University Master's
+programme in Data Analytics – AI and Social Data,
+Roma Tre University.
+
+## Author
+
+Anna Alexandrova, 2026
