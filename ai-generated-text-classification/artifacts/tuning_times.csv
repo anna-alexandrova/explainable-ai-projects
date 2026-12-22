@@ -1,0 +1,10 @@
+feature_set,model,tuning_time_s
+length_only,logistic_regression,9.530540300067514
+original,logistic_regression,117.2248676000163
+revised,logistic_regression,97.76091710000765
+length_only,random_forest,472.8341873999452
+original,random_forest,6698.446199600003
+revised,random_forest,5675.047370400047
+length_only,xgboost,160.3610851999838
+original,xgboost,720.8823489999631
+revised,xgboost,661.4640177000547
