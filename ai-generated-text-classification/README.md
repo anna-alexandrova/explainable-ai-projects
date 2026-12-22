@@ -73,6 +73,49 @@ linguistic features through explainable AI techniques.
 
 [Full analysis notebook](ai_generated_text_classification_xai.ipynb)
 
+
+## Reproducibility
+
+The analysis was conducted using Python 3.11.1.
+
+Install the required Python packages:
+
+~~~bash
+python -m pip install -r requirements.txt
+~~~
+
+Download the NLTK tokenization resource:
+
+~~~bash
+python -m nltk.downloader punkt_tab
+~~~
+
+No pretrained spaCy pipeline is required, as the notebook uses
+a blank English pipeline for tokenization and sentence segmentation.
+
+Open the notebook in Jupyter and run it from the project directory.
+The dataset is obtained from Hugging Face.
+
+The requirements file records the versions of the direct
+project dependencies rather than a complete environment lockfile.
+
+## Saved artifacts
+
+The `artifacts/` directory contains:
+
+- `models/`: nine fitted classifiers for the length-only,
+  original and revised feature sets.
+- `cv_results/`: complete cross-validation results from
+  hyperparameter optimization.
+- `tuning_times.csv`: recorded hyperparameter optimization times.
+
+The saved models can be loaded using `joblib`, avoiding
+repeated model training and hyperparameter optimization.
+
+Use the package versions specified in `requirements.txt`
+to minimize compatibility issues when loading serialized models.
+Only load serialized models from trusted sources.
+
 ## Academic context
 
 Explainable AI coursework — Second-level University Master's
