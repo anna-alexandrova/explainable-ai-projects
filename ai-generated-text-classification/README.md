@@ -2,7 +2,6 @@
 
 ![XAI](https://img.shields.io/badge/Explainable_AI-6C3483?style=flat-square)
 ![NLP](https://img.shields.io/badge/NLP-6C3483?style=flat-square)
-![Stylometry](https://img.shields.io/badge/Stylometry-6C3483?style=flat-square)
 ![Text Classification](https://img.shields.io/badge/Text_Classification-6C3483?style=flat-square)
 ![Feature Importance](https://img.shields.io/badge/Feature_Importance-6C3483?style=flat-square)
 ![Feature Interactions](https://img.shields.io/badge/Feature_Interactions-6C3483?style=flat-square)
