@@ -1,16 +1,12 @@
 # Linguistic Feature Importance and Interactions in AI-Generated Text Classification
 
-![XAI](https://img.shields.io/badge/Explainable_AI-6C3483?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-6C3483?style=flat-square)
-![Text Classification](https://img.shields.io/badge/Text_Classification-6C3483?style=flat-square)
-![Feature Importance](https://img.shields.io/badge/Feature_Importance-6C3483?style=flat-square)
-![Feature Interactions](https://img.shields.io/badge/Feature_Interactions-6C3483?style=flat-square)
+![Explainable AI](https://img.shields.io/badge/Explainable_AI-435B76?style=flat-square)
+![Computational Linguistics](https://img.shields.io/badge/Computational_Linguistics-435B76?style=flat-square)
+![AI-Generated Text Detection](https://img.shields.io/badge/AI--Generated_Text_Detection-435B76?style=flat-square)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
-![SHAP](https://img.shields.io/badge/SHAP-337AB7?style=flat-square)
+![Confounding Analysis](https://img.shields.io/badge/Confounding_Analysis-6C3483?style=flat-square)
+![Feature Attribution](https://img.shields.io/badge/Feature_Attribution-6C3483?style=flat-square)
+![Feature Interactions](https://img.shields.io/badge/Feature_Interactions-6C3483?style=flat-square)
 
 ## Research objective
 
